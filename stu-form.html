@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Students Data Form Using Js</title>
+<link rel="stylesheet"href="edit.css">
+</headl>
+<body>
+  <form id="form">
+  <h2>STUDENTS DATA FORM </h2>
+  <label for="name">Name:</label>
+  <input type="text" placeholder="yourname" id="name"><br><br>
+  <label for="age">Age:</label>
+  <input type="number"placeholder="eg:21" id="age"><br><br>
+  <label for="gender">Gender:</label>
+   <input type="radio" name="gender" value="Male" > Male <input type="radio" id="gender" name="gender" value="Female">Female <br><br>
+  <label for="#" id="">Courses:</label>
+   <select id="course">
+        <option value="">-- Select Course --</option>
+            <option value="JavaScript">JavaScript</option>
+                        <option value="HTML">HTML</option>
+            <option value="Python">python</option>
+                        <option value="C++">C++</option>
+   </select><br><br>
+   <label for="email" >Email:</label>
+   <input type="email" id="email" placeholder="eg:abc12@gmail.com"><br><br>
+<button class="btn">save</button>
+  </form>
+  <hr>
+<table border="2"  id="stu_table">
+  <thead>
+<tr>
+  <th>NAME</th><th>AGE</th><th>GENDER</th><th>COURSE</th><th>EMAIL</th><th>ACTION</th>
+</tr>
+</thead>
+<tbody ></tbody>
+</table>
+<script src="script.js"></script>
+</body>
+</html>
